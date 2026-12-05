@@ -1,0 +1,14 @@
+{
+  "name": "食刻｜飲食與熱量日記",
+  "short_name": "食刻",
+  "description": "記錄每日飲食、熱量與營養，透過 AI 整理食物或分析餐點照片。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f8f2",
+  "theme_color": "#f7f8f2",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
+
